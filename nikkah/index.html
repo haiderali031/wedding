@@ -246,6 +246,7 @@ section{position:relative}
 main{overflow-x:clip}
 .ct-name{text-wrap:balance}
 @media (min-width:385px){.ct-name.long{white-space:nowrap; font-size:15.8px; letter-spacing:-.005em}}
+@media (max-width:384px){.ct-name{font-size:16.5px}}
 </style>
 </head>
 <body>
@@ -371,6 +372,8 @@ main{overflow-x:clip}
       <h2 class="qh caps reveal" id="queries">For any queries</h2>
       <ul class="contacts reveal" aria-labelledby="queries">
         <li class="ct" data-k="0"><span class="ct-name">Asif Mushtaq Khan</span><span class="ct-num" aria-live="polite"></span><span class="ct-acts"><a class="cbtn wa" data-a="wa">WhatsApp</a><a class="cbtn" data-a="tel">Call</a></span></li>
+        <li class="ct" data-k="7"><span class="ct-name">Kashif Mushtaq Khan</span><span class="ct-num" aria-live="polite"></span><span class="ct-acts"><a class="cbtn wa" data-a="wa">WhatsApp</a><a class="cbtn" data-a="tel">Call</a></span></li>
+        <li class="ct" data-k="8"><span class="ct-name">Adeel Mushtaq Khan</span><span class="ct-num" aria-live="polite"></span><span class="ct-acts"><a class="cbtn wa" data-a="wa">WhatsApp</a><a class="cbtn" data-a="tel">Call</a></span></li>
         <li class="ct" data-k="3"><span class="ct-name long">Muhammad Naveed Akram</span><span class="ct-num" aria-live="polite"></span><span class="ct-acts"><a class="cbtn wa" data-a="wa">WhatsApp</a><a class="cbtn" data-a="tel">Call</a></span></li>
         <li class="ct" data-k="1"><span class="ct-name">M. Waqas Khan</span><span class="ct-num" aria-live="polite"></span><span class="ct-acts"><a class="cbtn wa" data-a="wa">WhatsApp</a><a class="cbtn" data-a="tel">Call</a></span></li>
         <li class="ct" data-k="6"><span class="ct-name">Mazhar Ali Khan</span><span class="ct-num" aria-live="polite"></span><span class="ct-acts"><a class="cbtn wa" data-a="wa">WhatsApp</a><a class="cbtn" data-a="tel">Call</a></span></li>
@@ -393,7 +396,7 @@ main{overflow-x:clip}
   var reduce = !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
 
   /* ---------- contacts: numbers stored reversed, assembled here ---------- */
-  var R = ['343488812329', '382183492329', '77094666416', '762197440329', '570735233329', '366080890329', '939748085669'];
+  var R = ['343488812329', '382183492329', '77094666416', '762197440329', '570735233329', '366080890329', '939748085669', '668899974329', '444409153329'];
   var msg = encodeURIComponent("Assalam o Alaikum! I have a query about Munayam & Hasan's Nikkah.");
   function fmt(d) { if (d.slice(0, 3) === '966') return '+966 ' + d.slice(3, 5) + ' ' + d.slice(5, 8) + ' ' + d.slice(8); return '+' + d.slice(0, 2) + ' ' + d.slice(2, 5) + ' ' + d.slice(5, 8) + ' ' + d.slice(8); }
   var items = document.querySelectorAll('.ct');
