@@ -454,6 +454,10 @@ main>header,main>section{position:relative; z-index:1}
 .cbtn.wa{background:none!important; color:#9A4522!important}
 .cbtn span,.cbtn{text-decoration:underline; text-decoration-color:rgba(154,69,34,.4); text-underline-offset:5px; text-decoration-thickness:1px}
 @media (prefers-reduced-motion:reduce){.sun svg{transform:translate3d(8%,-6%,0) skewX(-18deg) rotate(9deg)!important}}
+.ct-name{text-wrap:balance; min-width:0}
+.ct-acts{gap:4px}
+@media (max-width:384px){.ct-name{font-size:16.5px}}
+@media (min-width:385px){.ct-name.long{white-space:nowrap; font-size:17px; letter-spacing:-.005em}}
 </style>
 </head>
 <body>
@@ -607,6 +611,7 @@ main>header,main>section{position:relative; z-index:1}
           <li class="ct" data-k="0"><span class="ct-name">Asif Mushtaq Khan</span><span class="ct-num" aria-live="polite"></span><span class="ct-acts"><a class="cbtn wa" data-a="wa">WhatsApp</a><a class="cbtn" data-a="tel">Call</a></span></li>
           <li class="ct" data-k="1"><span class="ct-name">Kashif Mushtaq Khan</span><span class="ct-num" aria-live="polite"></span><span class="ct-acts"><a class="cbtn wa" data-a="wa">WhatsApp</a><a class="cbtn" data-a="tel">Call</a></span></li>
           <li class="ct" data-k="2"><span class="ct-name">Adeel Mushtaq Khan</span><span class="ct-num" aria-live="polite"></span><span class="ct-acts"><a class="cbtn wa" data-a="wa">WhatsApp</a><a class="cbtn" data-a="tel">Call</a></span></li>
+          <li class="ct" data-k="8"><span class="ct-name long">Muhammad Naveed Akram</span><span class="ct-num" aria-live="polite"></span><span class="ct-acts"><a class="cbtn wa" data-a="wa">WhatsApp</a><a class="cbtn" data-a="tel">Call</a></span></li>
           <li class="ct" data-k="3"><span class="ct-name">M. Waqas Khan</span><span class="ct-num" aria-live="polite"></span><span class="ct-acts"><a class="cbtn wa" data-a="wa">WhatsApp</a><a class="cbtn" data-a="tel">Call</a></span></li>
           <li class="ct" data-k="7"><span class="ct-name">Mazhar Ali Khan</span><span class="ct-num" aria-live="polite"></span><span class="ct-acts"><a class="cbtn wa" data-a="wa">WhatsApp</a><a class="cbtn" data-a="tel">Call</a></span></li>
           <li class="ct" data-k="4"><span class="ct-name">Hasan Ashfaq Khwaja</span><span class="ct-num" aria-live="polite"></span><span class="ct-acts"><a class="cbtn wa" data-a="wa">WhatsApp</a><a class="cbtn" data-a="tel">Call</a></span></li>
@@ -1082,7 +1087,7 @@ main>header,main>section{position:relative; z-index:1}
   })();
 
   /* ---------------- contacts: numbers stored reversed, assembled here ---------------- */
-  var R = ['343488812329', '668899974329', '444409153329', '382183492329', '802924060329', '570735233329', '366080890329', '939748085669'];
+  var R = ['343488812329', '668899974329', '444409153329', '382183492329', '802924060329', '570735233329', '366080890329', '939748085669', '762197440329'];
   var msg = encodeURIComponent("Assalam o Alaikum! I have a query about Haider & Ayesha's Walima.");
   function fmt(d) {
     if (d.slice(0, 3) === '966') return '+966 ' + d.slice(3, 5) + ' ' + d.slice(5, 8) + ' ' + d.slice(8);
