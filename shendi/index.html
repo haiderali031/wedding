@@ -292,6 +292,19 @@ html.gated, html.gated body{overflow:hidden; height:100%}
   .watermark,.plaque,.hint,.cue span,.music i{animation:none!important}
 }
 .cards{grid-template-columns:1fr!important; max-width:540px; margin-inline:auto}
+
+/* ---- final pass ---- */
+.hint{position:relative; z-index:3; background:#FCFAF5!important; padding:13px 22px 14px; box-shadow:0 10px 24px rgba(40,48,34,.22); animation:none!important; opacity:1}
+.gate.open .hint{opacity:0!important}
+.contacts{text-align:left; padding:4px 18px; background:rgba(252,250,245,.75); border:1px solid rgba(140,111,56,.35)}
+.ct{display:grid; grid-template-columns:1fr auto; align-items:center; gap:0 8px; padding:10px 0; border-top:1px solid rgba(140,111,56,.22)}
+.ct-name{font-size:19px; line-height:1.25}
+.ct-num{grid-row:2; font-size:15px}
+.ct-acts{grid-column:2; grid-row:1 / span 2; margin:0; gap:4px}
+.cbtn{border:0; min-height:42px; padding:0 6px; font-size:10px; letter-spacing:.07em; text-decoration:underline; text-decoration-thickness:1px; text-decoration-color:rgba(78,90,68,.4); text-underline-offset:5px}
+.cbtn.wa,.cbtn.wa:hover{background:none; color:var(--sage-deep)}
+.ct-name{text-wrap:balance}
+@media (min-width:385px){.ct-name.long{white-space:nowrap; font-size:15.8px; letter-spacing:-.005em}}
 </style>
 </head>
 <body>
@@ -432,10 +445,10 @@ html.gated, html.gated body{overflow:hidden; height:100%}
         <h2 id="queries" class="q-head caps reveal">For any queries</h2>
         <ul class="contacts reveal" style="--d:.1s">
           <li class="ct" data-k="0"><span class="ct-name">Asif Mushtaq Khan</span><span class="ct-num" aria-live="polite"></span><span class="ct-acts"><a class="cbtn wa" data-a="wa">WhatsApp</a><a class="cbtn" data-a="tel">Call</a></span></li>
+          <li class="ct" data-k="3"><span class="ct-name long">Muhammad Naveed Akram</span><span class="ct-num" aria-live="polite"></span><span class="ct-acts"><a class="cbtn wa" data-a="wa">WhatsApp</a><a class="cbtn" data-a="tel">Call</a></span></li>
           <li class="ct" data-k="1"><span class="ct-name">M. Waqas Khan</span><span class="ct-num" aria-live="polite"></span><span class="ct-acts"><a class="cbtn wa" data-a="wa">WhatsApp</a><a class="cbtn" data-a="tel">Call</a></span></li>
           <li class="ct" data-k="6"><span class="ct-name">Mazhar Ali Khan</span><span class="ct-num" aria-live="polite"></span><span class="ct-acts"><a class="cbtn wa" data-a="wa">WhatsApp</a><a class="cbtn" data-a="tel">Call</a></span></li>
           <li class="ct" data-k="2"><span class="ct-name">M. Haider Ali Khan</span><span class="ct-num" aria-live="polite"></span><span class="ct-acts"><a class="cbtn wa" data-a="wa">WhatsApp</a><a class="cbtn" data-a="tel">Call</a></span></li>
-          <li class="ct" data-k="3"><span class="ct-name">Emaan-e-Zahra Khan</span><span class="ct-num" aria-live="polite"></span><span class="ct-acts"><a class="cbtn wa" data-a="wa">WhatsApp</a><a class="cbtn" data-a="tel">Call</a></span></li>
           <li class="ct" data-k="4"><span class="ct-name">M. Hussain Asif Khan</span><span class="ct-num" aria-live="polite"></span><span class="ct-acts"><a class="cbtn wa" data-a="wa">WhatsApp</a><a class="cbtn" data-a="tel">Call</a></span></li>
           <li class="ct" data-k="5"><span class="ct-name">M. Shahmeer Khan</span><span class="ct-num" aria-live="polite"></span><span class="ct-acts"><a class="cbtn wa" data-a="wa">WhatsApp</a><a class="cbtn" data-a="tel">Call</a></span></li>
         </ul>
@@ -443,7 +456,7 @@ html.gated, html.gated body{overflow:hidden; height:100%}
       <script>
       (function () {
         /* numbers are stored reversed and only assembled here, so they are not plain text in the page source */
-        var R = ['343488812329', '382183492329', '77094666416', '152889480329', '570735233329', '366080890329', '939748085669'];
+        var R = ['343488812329', '382183492329', '77094666416', '762197440329', '570735233329', '366080890329', '939748085669'];
         var msg = encodeURIComponent("Assalam o Alaikum! I have a query about Munayam & Hasan's Shendi.");
         function fmt(d) { if (d.slice(0, 3) === '966') return '+966 ' + d.slice(3, 5) + ' ' + d.slice(5, 8) + ' ' + d.slice(8); return '+' + d.slice(0, 2) + ' ' + d.slice(2, 5) + ' ' + d.slice(5, 8) + ' ' + d.slice(8); }
         var items = document.querySelectorAll('.ct');

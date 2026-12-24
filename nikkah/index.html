@@ -228,6 +228,24 @@ section{position:relative}
   .js .stamp{opacity:.88!important; transform:rotate(-14deg)!important}
   .shamsa .rays,.g-tap,.music i{animation:none!important}
 }
+
+/* ---- final pass ---- */
+.when2{font-size:13px; letter-spacing:.14em; color:#6E4E14}
+.par b{font-size:11.5px; letter-spacing:.15em}
+.fields .k{font-size:10.5px; letter-spacing:.17em; color:#7A5A1E}
+.sig .lab{font-size:9.5px; letter-spacing:.13em; color:#7A5A1E}
+.doc-head .t b{text-transform:uppercase}
+.nama-ur{line-height:1.75} .nama-en{margin-top:18px}
+.mb-ur{line-height:1.75} .mb-en{margin-top:18px}
+.contacts{gap:0; border:1px solid rgba(227,199,126,.38); padding:4px 14px 4px 16px; background:rgba(255,255,255,.035)}
+.ct{border:0; background:none; padding:10px 0; gap:0 8px}
+.ct + .ct{border-top:1px solid rgba(227,199,126,.18)}
+.ct-name{font-size:18px; line-height:1.3}
+.cbtn{border:0; min-height:42px; font-size:10.5px; letter-spacing:.08em; padding:0 6px; text-decoration:underline; text-decoration-thickness:1px; text-decoration-color:rgba(227,199,126,.45); text-underline-offset:5px}
+.cbtn.wa{background:none; color:var(--gold-l)}
+main{overflow-x:clip}
+.ct-name{text-wrap:balance}
+@media (min-width:385px){.ct-name.long{white-space:nowrap; font-size:15.8px; letter-spacing:-.005em}}
 </style>
 </head>
 <body>
@@ -353,10 +371,10 @@ section{position:relative}
       <h2 class="qh caps reveal" id="queries">For any queries</h2>
       <ul class="contacts reveal" aria-labelledby="queries">
         <li class="ct" data-k="0"><span class="ct-name">Asif Mushtaq Khan</span><span class="ct-num" aria-live="polite"></span><span class="ct-acts"><a class="cbtn wa" data-a="wa">WhatsApp</a><a class="cbtn" data-a="tel">Call</a></span></li>
+        <li class="ct" data-k="3"><span class="ct-name long">Muhammad Naveed Akram</span><span class="ct-num" aria-live="polite"></span><span class="ct-acts"><a class="cbtn wa" data-a="wa">WhatsApp</a><a class="cbtn" data-a="tel">Call</a></span></li>
         <li class="ct" data-k="1"><span class="ct-name">M. Waqas Khan</span><span class="ct-num" aria-live="polite"></span><span class="ct-acts"><a class="cbtn wa" data-a="wa">WhatsApp</a><a class="cbtn" data-a="tel">Call</a></span></li>
         <li class="ct" data-k="6"><span class="ct-name">Mazhar Ali Khan</span><span class="ct-num" aria-live="polite"></span><span class="ct-acts"><a class="cbtn wa" data-a="wa">WhatsApp</a><a class="cbtn" data-a="tel">Call</a></span></li>
         <li class="ct" data-k="2"><span class="ct-name">M. Haider Ali Khan</span><span class="ct-num" aria-live="polite"></span><span class="ct-acts"><a class="cbtn wa" data-a="wa">WhatsApp</a><a class="cbtn" data-a="tel">Call</a></span></li>
-        <li class="ct" data-k="3"><span class="ct-name">Emaan-e-Zahra Khan</span><span class="ct-num" aria-live="polite"></span><span class="ct-acts"><a class="cbtn wa" data-a="wa">WhatsApp</a><a class="cbtn" data-a="tel">Call</a></span></li>
         <li class="ct" data-k="4"><span class="ct-name">M. Hussain Asif Khan</span><span class="ct-num" aria-live="polite"></span><span class="ct-acts"><a class="cbtn wa" data-a="wa">WhatsApp</a><a class="cbtn" data-a="tel">Call</a></span></li>
         <li class="ct" data-k="5"><span class="ct-name">M. Shahmeer Khan</span><span class="ct-num" aria-live="polite"></span><span class="ct-acts"><a class="cbtn wa" data-a="wa">WhatsApp</a><a class="cbtn" data-a="tel">Call</a></span></li>
       </ul>
@@ -375,7 +393,7 @@ section{position:relative}
   var reduce = !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
 
   /* ---------- contacts: numbers stored reversed, assembled here ---------- */
-  var R = ['343488812329', '382183492329', '77094666416', '152889480329', '570735233329', '366080890329', '939748085669'];
+  var R = ['343488812329', '382183492329', '77094666416', '762197440329', '570735233329', '366080890329', '939748085669'];
   var msg = encodeURIComponent("Assalam o Alaikum! I have a query about Munayam & Hasan's Nikkah.");
   function fmt(d) { if (d.slice(0, 3) === '966') return '+966 ' + d.slice(3, 5) + ' ' + d.slice(5, 8) + ' ' + d.slice(8); return '+' + d.slice(0, 2) + ' ' + d.slice(2, 5) + ' ' + d.slice(5, 8) + ' ' + d.slice(8); }
   var items = document.querySelectorAll('.ct');
